@@ -1,0 +1,11 @@
+version: 2
+sources:
+  - name: intake
+    schema: main
+    tables:
+      - name: raw_orders
+        loaded_at_field: loaded_at
+        config:
+          freshness:
+            warn_after: {count: 1, period: hour}
+            error_after: {count: 2, period: hour}
