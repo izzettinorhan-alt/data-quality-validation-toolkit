@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv*/
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+dbt_quality/target/
+dbt_quality/logs/
+dbt_quality/dbt_packages/
+dbt_quality/.user.yml
+capstone-run/
