@@ -1,0 +1,9 @@
+name: book76_quality
+version: '1.0.0'
+config-version: 2
+profile: book76_quality
+model-paths: ["models"]
+test-paths: ["tests"]
+models:
+  book76_quality:
+    +materialized: table

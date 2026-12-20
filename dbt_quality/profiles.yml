@@ -1,0 +1,8 @@
+book76_quality:
+  target: lab
+  outputs:
+    lab:
+      type: duckdb
+      path: lab.duckdb
+      schema: main
+      threads: 1
